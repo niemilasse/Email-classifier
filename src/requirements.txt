@@ -1,5 +1,0 @@
-pandas
-scikit-learn
-joblib
-python-dotenv
-requests
