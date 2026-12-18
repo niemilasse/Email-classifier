@@ -9,7 +9,7 @@ from email.parser import BytesParser
 from dotenv import load_dotenv
 from pathlib import Path
 
-load_dotenv()
+load_dotenv( Path(__file__).resolve().parent.parent / ".env")
 
 IMAP_HOST = os.getenv("IMAP_HOST")
 IMAP_PORT = int(os.getenv("IMAP_PORT", 993))
