@@ -111,7 +111,7 @@ for msg in messages:
                 stats["needs_action"] += 1
             if ai_result["reply_suggestion"] != "":
                 stats["reply_suggestions"] += 1
-                reply_suggestions += ai_result["reply_suggestion"]
+                reply_suggestions.append(ai_result["reply_suggestion"])
             stats[final_category] += 1
 
         except Exception as error:
@@ -221,4 +221,4 @@ for reply in reply_suggestions:
         print("Prediction accepted!")"""
 
 
-    print("Processing complete.")
+print("Processing complete.")
