@@ -6,8 +6,9 @@ from sklearn.pipeline import Pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report
+from pathlib import Path
 
-data = pd.read_csv("emails.csv")
+data = pd.read_csv(Path(__file__).resolve().parent / "emails.csv")
 
 data.columns = data.columns.str.strip()
 
@@ -51,6 +52,6 @@ predictions = model.predict(X_test)
 print("\nModel evaluation:")
 print(classification_report(y_test, predictions))
 
-joblib.dump(model,"email_classifier.joblib")
+joblib.dump(model, Path(__file__).resolve().parent / "email_classifier.joblib")
 
 print("Model saved successfully!")
