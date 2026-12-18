@@ -148,32 +148,32 @@ for msg in messages:
 
 
 
-    print("\n" + "=" * 45)
-    print("          EMAIL SESSION SUMMARY")
-    print("=" * 45)
+print("\n" + "=" * 45)
+print("          EMAIL SESSION SUMMARY")
+print("=" * 45)
 
-    print(f"Emails fetched:          {stats['fetched']}")
-    print(f"New emails saved:        {stats['new']}")
-    print(f"Emails classified:       {stats['classified']}")
-    print(f"Ollama analyses:         {stats['ollama_analysed']}")
-    print(f"Emails needing action:   {stats['needs_action']}")
-    print(f"Reply suggestions:       {stats['reply_suggestions']}")
-    print(f"Failed emails:           {stats['failed']}")
+print(f"Emails fetched:          {stats['fetched']}")
+print(f"New emails saved:        {stats['new']}")
+print(f"Emails classified:       {stats['classified']}")
+print(f"Ollama analyses:         {stats['ollama_analysed']}")
+print(f"Emails needing action:   {stats['needs_action']}")
+print(f"Reply suggestions:       {stats['reply_suggestions']}")
+print(f"Failed emails:           {stats['failed']}")
 
-    print("\nCATEGORY BREAKDOWN")
-    print(f"Work:                    {stats['Work']}")
-    print(f"School:                  {stats['School']}")
-    print(f"Finance:                 {stats['Finance']}")
-    print(f"Personal:                {stats['Personal']}")
-    print(f"Newsletter:              {stats['Newsletter']}")
-    print(f"Shopping:                {stats['Shopping']}")
-    print(f"Other:                   {stats['Other']}")
+print("\nCATEGORY BREAKDOWN")
+print(f"Work:                    {stats['Work']}")
+print(f"School:                  {stats['School']}")
+print(f"Finance:                 {stats['Finance']}")
+print(f"Personal:                {stats['Personal']}")
+print(f"Newsletter:              {stats['Newsletter']}")
+print(f"Shopping:                {stats['Shopping']}")
+print(f"Other:                   {stats['Other']}")
 
-    print("\nREPLY SUGGESTIONS")
-    if len(reply_suggestions) == 0:
-        print("No reply suggestions.")
-    for reply in reply_suggestions:
-        print("\n", reply)
+print("\nREPLY SUGGESTIONS")
+if len(reply_suggestions) == 0:
+    print("No reply suggestions.")
+for reply in reply_suggestions:
+    print(reply)
 
     """
     print("\n----------------------")
