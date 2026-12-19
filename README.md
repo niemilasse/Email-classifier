@@ -31,22 +31,22 @@ But the user can of course add or delete categories as they please while trainin
 - Python-dotenv
 
 # Project structure
-Email-classifier/
-│
-├── src/
-│   ├── Emails.py
-│   ├── fetch_emails.py
-│   ├── classifier.py
-│   ├── classifier_training.py
-│   ├── database.py
-│   ├── AI_review.py
-│   ├── verify_classifications.py
-│   └── retrain_from_sql.py
-│   └── emails.csv.example
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
+#Email-classifier/
+#│
+#├── src/
+#│   ├── Emails.py
+#│   ├── fetch_emails.py
+#│   ├── classifier.py
+#│   ├── classifier_training.py
+#│   ├── database.py
+#│   ├── AI_review.py
+#│   ├── verify_classifications.py
+#│   └── retrain_from_sql.py
+#│   └── emails.csv.example
+#├── .env.example
+#├── .gitignore
+#├── requirements.txt
+#└── README.md
 
 # Installation
 1. Clone the repository
